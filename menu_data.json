@@ -1,0 +1,94 @@
+{
+    "_metadata": {
+        "nama_kafe": "Kopiku Cafe",
+        "deskripsi": "Kafe modern dengan menu makanan dan minuman kekinian"
+    },
+
+    "kategori": {
+        "makanan": {
+            "deskripsi": "Makanan berat & ringan",
+            "items": {
+                "nasi goreng spesial": 35000,
+                "mie goreng jawa": 28000,
+                "burger daging sapi": 45000,
+                "pizza margherita": 55000,
+                "chicken steak": 50000,
+                "kentang goreng": 20000,
+                "salad buah": 25000,
+                "sandwich tuna": 30000,
+                "ayam goreng krispi": 35000,
+                "sate ayam": 40000
+            }
+        },
+        "minuman": {
+            "deskripsi": "Minuman panas & dingin",
+            "items": {
+                "kopi hitam": 15000,
+                "cappuccino": 25000,
+                "cafe latte": 30000,
+                "matcha latte": 32000,
+                "teh tarik": 18000,
+                "jus jeruk": 15000,
+                "jus mangga": 18000,
+                "air mineral": 5000,
+                "soft drink": 10000,
+                "milkshake coklat": 35000
+            }
+        }
+    },
+
+    "ukuran": {
+        "kecil": 0,
+        "small": 0,
+        "regular": 1,
+        "sedang": 1,
+        "medium": 1,
+        "besar": 2,
+        "large": 2
+    },
+
+    "trigger_intents": {
+        "salam": {
+            "kata_kunci": ["halo", "hai", "hey", "siang", "pagi", "sore", "malam", "selamat", "met", "hi", "helo", "hy", "apa kabar", "kabar", "assalamualaikum", "shalom", "bro", "kak", "permisi"],
+            "response_template": [
+                "Halo! Ada yang bisa saya bantu?",
+                "Hai! Ada yang bisa dibantu hari ini?",
+                "Halo! Mau pesan atau lihat menu?"
+            ]
+        },
+        "cek_menu": {
+            "kata_kunci": ["menu", "daftar", "list", "apa saja", "tersedia", "jual", "punya", "makanan apa", "minuman apa", "ada", "manis", "segar", "pedas", "vegetarian", "sehat", "gula", "kafein", "tanpa", "berat", "ringan", "camilan", "cemilan", "jajanan", "sarapan", "roti", "pastry", "anak", "ngopi", "ngemil"],
+            "response_template": "Berikut menu yang tersedia:\n\n{menu_list}\n\nKetik 'rekomendasi' untuk saran dari kami, atau langsung sebutkan pesanan Anda!"
+        },
+        "rekomendasi": {
+            "kata_kunci": ["rekomendasi", "saran", "enak", "favorit", "best seller", "populer", "recommend", "rekomen", "murah", "mahal", "termurah", "termahal", "cocok", "pas", "laris", "paling laris", "paling banyak", "banyak dibeli", "lapar", "kenyang", "ngantuk", "nongkrong", "pertama kali", "wajib dicoba", "baru pertama", "baru kesini", "sebaiknya", "seharusnya", "baiknya"],
+            "response_template": "Rekomendasi kami:\n{recommendations}\n\nTertarik untuk memesan?"
+        },
+        "pesan": {
+            "kata_kunci": ["pesan", "order", "beli", "mau", "ingin", "saya mau", "aku mau", "saya pesan", "aku pesan"],
+            "response_template": null
+        },
+        "konfirmasi": {
+            "kata_kunci": ["ya", "iya", "benar", "betul", "sudah", "oke", "ok", "siap", "y", "yes", "bener"],
+            "response_template": null
+        },
+        "tolak": {
+            "kata_kunci": ["tidak", "bukan", "salah", "nggak", "belum", "gak", "no", "bukan itu", "nggak jadi"],
+            "response_template": null
+        },
+        "terima_kasih": {
+            "kata_kunci": ["terima kasih", "makasih", "thanks", "thank you", "trimakasih", "trims", "thx"],
+            "response_template": "Sama-sama! Ada lagi yang bisa kami bantu?"
+        },
+        "bantuan": {
+            "kata_kunci": ["bantuan", "help", "tolong", "panduan", "cara", "how", "guide", "buka", "tutup", "promo", "qris", "wifi", "dibawa pulang", "take away", "acara", "bayar", "bantu", "jam berapa", "online", "siapa", "kamu", "bingung", "pertama"],
+            "response_template": "Cara menggunakan chatbot Kopiku Cafe:\n- Ketik 'menu' untuk melihat daftar menu\n- Ketik 'rekomendasi' untuk saran menu\n- Ketik 'pesan [nama_item]' untuk memesan\n- Ketik 'selesai' untuk mengakhiri\n\nUntuk info cafe: buka setiap hari jam 08.00 - 22.00, terima QRIS, ada WiFi, bisa bungkus/dine in."
+        },
+        "keluar": {
+            "kata_kunci": ["selesai", "exit", "quit", "keluar", "tutup", "bye", "dadah", "sampai jumpa"],
+            "response_template": "Terima kasih telah berkunjung ke Kopiku Cafe! Sampai jumpa lagi :)"
+        }
+    },
+
+    "disfluencies": ["eee", "emm", "emm", "anu", "ah", "oh", "eh", "ehm", "mmm", "hmm"]
+}

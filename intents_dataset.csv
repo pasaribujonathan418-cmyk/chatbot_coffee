@@ -1,0 +1,402 @@
+text,intent
+halo,salam
+hai,salam
+selamat pagi,salam
+selamat siang,salam
+selamat sore,salam
+selamat malam,salam
+hey,salam
+hi juga,salam
+helo,salam
+permisi,salam
+pagi bos,salam
+siang kak,salam
+sore,salam
+malam,salam
+selamat datang,salam
+halo selamat pagi,salam
+hai selamat siang,salam
+menu apa saja yang tersedia,cek_menu
+daftar menu,cek_menu
+list menu,cek_menu
+apa saja makanan yang ada,cek_menu
+apa saja minuman yang disediakan,cek_menu
+aku mau lihat menu,cek_menu
+tunjukin menu,cek_menu
+menu makanan apa aja,cek_menu
+menu minuman apa aja,cek_menu
+apa yang kalian jual,cek_menu
+ada menu apa saja,cek_menu
+makanan apa yang tersedia,cek_menu
+minuman apa yang ada,cek_menu
+kasih lihat daftar menu,cek_menu
+apa saja yang kalian punya,cek_menu
+menu lengkapnya apa aja,cek_menu
+ada makanan apa,cek_menu
+ada minuman apa,cek_menu
+rekomendasi menu,rekomendasi
+menu apa yang enak,rekomendasi
+saran menu,rekomendasi
+best seller apa,rekomendasi
+menu favorit,rekomendasi
+yang paling laris apa,rekomendasi
+rekomendasi dong,rekomendasi
+saran makanan,rekomendasi
+rekomendasi minuman,rekomendasi
+menu andalan kalian apa,rekomendasi
+apa yang kamu rekomendasikan,rekomendasi
+ada rekomendasi,rekomendasi
+menu paling populer,rekomendasi
+enak yang mana,rekomendasi
+kasih rekomendasi,rekomendasi
+rekomendasi makanan enak,rekomendasi
+saranku dong,rekomendasi
+apa yang paling laku,rekomendasi
+beras harganya nasi goreng,cek_harga
+nasi goreng berapa,cek_harga
+harga kopi hitam,cek_harga
+berapa harga pizza,cek_harga
+cappuccino harganya berapa,cek_harga
+berapa biaya sate ayam,cek_harga
+harga minuman,cek_harga
+berapa an harganya,cek_harga
+makanan termurah berapa,cek_harga
+soft drink berapa,cek_harga
+berapa harga makanan,cek_harga
+harga makanan,cek_harga
+burger berapa harganya,cek_harga
+milkshake coklat price,cek_harga
+biaya chicken steak,cek_harga
+berapa harga minuman,cek_harga
+harga semua menu,cek_harga
+murah mana nasi goreng sama mie goreng,cek_harga
+saya mau pesan nasi goreng,pesan
+aku mau order kopi hitam,pesan
+pesan burger,pesan
+saya ingin pesan pizza,pesan
+beli cappuccino,pesan
+mau pesan sate ayam,pesan
+aku pesan mie goreng,pesan
+tolong pesankan chicken steak,pesan
+saya order nasi goreng,pesan
+minta nasi goreng,pesan
+mau beli kopi,pesan
+pesan dong minuman,pesan
+saya pesan makanan,pesan
+aku mau mesen,pesan
+saya mau beli,pesan
+saya pesan nasi goreng dua porsi,pesan
+kakak pesan burger,pesan
+kak minta cappuccino,pesan
+order kopi,pesan
+pesan minuman,pesan
+saya pesan,pesan
+mau order,pesan
+ya,konfirmasi
+iya,konfirmasi
+ya betul,konfirmasi
+iya benar,konfirmasi
+sudah,konfirmasi
+oke,konfirmasi
+ok,konfirmasi
+siap,konfirmasi
+ya pesan,konfirmasi
+bener,konfirmasi
+iya betul,konfirmasi
+ok sip,konfirmasi
+iya sudah,konfirmasi
+benar,konfirmasi
+ya itu,konfirmasi
+iya pesanan itu,konfirmasi
+betul banget,konfirmasi
+ya benar itu,konfirmasi
+oke jadi,konfirmasi
+siap bos,konfirmasi
+iyes,konfirmasi
+tidak,tolak
+bukan,tolak
+tidak jadi,tolak
+salah,tolak
+nggak,tolak
+belum,tolak
+batal,tolak
+cancel,tolak
+tidak itu,tolak
+gak jadi,tolak
+bukan itu,tolak
+tidak mau,tolak
+lain kali,tolak
+urungkan,tolak
+batalkan saja,tolak
+nggak jadi,tolak
+bukan pesanan itu,tolak
+tidak pesan,tolak
+belum jadi,tolak
+tidak selesai,tolak
+batalkan,tolak
+dibatalkan,tolak
+tolong batalkan,tolak
+saya batalkan,tolak
+aku batalkan,tolak
+tolong dibatalkan,tolak
+saya urungkan,tolak
+pesanan saya batalkan,tolak
+saya batalkan pesanan saya,tolak
+aku mau batalkan,tolak
+mau dibatalkan,tolak
+pesanan ingin dibatalkan,tolak
+cancel pesanan,tolak
+batalin aja,tolak
+batalkan order,tolak
+saya cancel,tolak
+membatalkan pesanan,tolak
+tolong cancel,tolak
+terima kasih,terima_kasih
+makasih,terima_kasih
+thanks,terima_kasih
+thank you,terima_kasih
+terimakasih,terima_kasih
+trims,terima_kasih
+thx,terima_kasih
+makasih banyak,terima_kasih
+terima kasih kembali,terima_kasih
+thanks a lot,terima_kasih
+baik terima kasih,terima_kasih
+oke makasih,terima_kasih
+makasi kak,terima_kasih
+thanks bro,terima_kasih
+terima kasih atas bantuannya,terima_kasih
+tanks,terima_kasih
+bantuan,bantuan
+help,bantuan
+cara pakai,bantuan
+bagaimana cara,bantuan
+tolong bantu,bantuan
+panduan,bantuan
+guide,bantuan
+cara menggunakan,bantuan
+cara order,bantuan
+cara pesan,bantuan
+bantuan dong,bantuan
+bagaimana caranya,bantuan
+apa yang bisa kamu lakukan,bantuan
+ada yang bisa bantu,bantuan
+cara kerjanya gimana,bantuan
+petunjuk penggunaan,bantuan
+tolong jelaskan,bantuan
+tolong dibantu,bantuan
+mohon bantuannya,bantuan
+ada panduan,bantuan
+cara transaksi,bantuan
+bagaimana cara order,bantuan
+bisa tolong saya,bantuan
+selesai,keluar
+exit,keluar
+quit,keluar
+keluar,keluar
+tutup,keluar
+bye,keluar
+dadah,keluar
+sampai jumpa,keluar
+mau keluar,keluar
+udah dulu,keluar
+cukup,keluar
+selesai dulu,keluar
+bye bye,keluar
+see you,keluar
+nanti lagi,keluar
+udah selesai,keluar
+gitu aja,keluar
+cukup terima kasih,keluar
+makasih ya,terima_kasih
+makasih banyak ya,terima_kasih
+terima kasih banyak,terima_kasih
+thanks banget,terima_kasih
+makasih bos,terima_kasih
+terima kasih ya,terima_kasih
+thank you very much,terima_kasih
+siang, salam
+pagi kak, salam
+permisi kak, salam
+halo kak, salam
+hi there, salam
+good morning, salam
+good evening, salam
+kalau es teh,cek_menu
+kalau teh,cek_menu
+kalau kopi,cek_menu
+kalau nasi goreng,cek_menu
+kalo kopi,cek_menu
+kalo teh,cek_menu
+kalo es teh,cek_menu
+es teh,cek_menu
+teh,cek_menu
+es teh ada,cek_menu
+teh ada,cek_menu
+kalau ada kopi,cek_menu
+kalau menu,cek_menu
+kalau ada makanan,cek_menu
+yang murah,rekomendasi
+yang termurah,rekomendasi
+yang paling murah,rekomendasi
+yang hemat,rekomendasi
+yang mahal,rekomendasi
+yang termahal,rekomendasi
+yang paling mahal,rekomendasi
+yang premium,rekomendasi
+yang murah meriah,rekomendasi
+cocok buat dingin dingin,rekomendasi
+cocok buat hujan hujan,rekomendasi
+yang cocok buat dingin,rekomendasi
+yang hangat hangat,rekomendasi
+cocok buat cuaca panas,rekomendasi
+yang segar segar,rekomendasi
+yang cocok buat gerah,rekomendasi
+budget 50000 makanan apa yang cocok,budget_inquiry
+budget 30rb minuman apa aja,budget_inquiry
+budget 20 ribu makanan apa yang bisa dibeli,budget_inquiry
+budget Rp50.000 minuman apa saja,budget_inquiry
+budget 100rb makanan minuman apa yang cocok,budget_inquiry
+uang 50000 mau beli makanan apa ya,budget_inquiry
+duit 30rb minuman apa yang cocok,budget_inquiry
+modal 20rb makanan apa ya,budget_inquiry
+dana 50rb rekomendasi makanan,budget_inquiry
+budget 25000 cocok buat makan apa ya,budget_inquiry
+budget 15rb minuman apa yang pas,budget_inquiry
+kombinasi makanan minuman budget 50rb,budget_inquiry
+apa kabar,salam
+kabar baik,salam
+apa kabar nih,salam
+gimana kabarnya,salam
+menu yang paling laris apa,rekomendasi
+makanan yang paling laris,rekomendasi
+minuman yang paling laku,rekomendasi
+menu favorit yang paling banyak dibeli,rekomendasi
+best seller di sini apa,rekomendasi
+menu populer apa aja,rekomendasi
+apa yang paling laris di sini,rekomendasi
+menu yang paling banyak dipesan,rekomendasi
+ada minuman yang manis?,cek_menu
+ada minuman dingin yang segar?,cek_menu
+minuman favorit pelanggan apa saja?,rekomendasi
+ada minuman tanpa gula tidak?,cek_menu
+ada makanan berat apa saja?,cek_menu
+menu makanan yang paling laris apa?,rekomendasi
+ada nasi goreng?,cek_menu
+ada makanan pedas?,cek_menu
+ada makanan yang cocok buat sarapan?,rekomendasi
+ada camilan untuk teman ngopi?,cek_menu
+ada kentang goreng?,cek_menu
+ada roti atau pastry?,cek_menu
+menu yang murah apa ya?,rekomendasi
+ada makanan untuk anak-anak?,cek_menu
+menu dibawah rp20.000 ada apa saja?,budget_inquiry
+saya punya uang rp50.000 dapat makanan dan minuman apa,budget_inquiry
+makanan termurah apa?,rekomendasi
+minuman termurah apa?,rekomendasi
+paket hemat ada tidak?,budget_inquiry
+saya lagi ngantuk enaknya pesan apa?,rekomendasi
+saya suka minum manis rekomendasinya apa?,rekomendasi
+saya tidak suka kopi sebaiknya pesan apa?,rekomendasi
+saya lapar menu yang mengenyangkan apa?,rekomendasi
+saya mau nongkrong lama enaknya pesan apa?,rekomendasi
+menu yang cocok untuk cuaca panas apa?,rekomendasi
+kalau hujan enaknya pesan apa?,rekomendasi
+saya pertama kali kesini menu yang wajib dicoba apa?,rekomendasi
+ada rekomendasi kopi dan cemilan?,rekomendasi
+minuman yang cocok dengan brownies apa?,rekomendasi
+ada menu yang tidak pedas?,cek_menu
+ada minuman tanpa kafein?,cek_menu
+ada makanan vegetarian?,cek_menu
+ada minuman rendah gula?,cek_menu
+ada menu yang sehat?,cek_menu
+cafe buka jam berapa?,bantuan
+cafe tutup jam berapa?,bantuan
+bisa pesan untuk dibawa pulang?,bantuan
+bisa pesan banyak untuk acara?,bantuan
+ada promo hari ini?,bantuan
+bisa bayar pakai qris?,bantuan
+ada wifi tidak?,bantuan
+halo kopiku cafe,salam
+hai chatbot,salam
+assalamualaikum,salam
+shalom,salam
+halo ada menu apa saja,cek_menu
+hai saya mau lihat daftar minuman,cek_menu
+permisi bisa bantu pilih menu,bantuan
+halo saya baru pertama kali kesini,rekomendasi
+kamu bisa bantu apa,bantuan
+di sini jual apa saja,cek_menu
+ada rekomendasi menu,rekomendasi
+menu favorit disini apa,rekomendasi
+yang paling laris apa ya,rekomendasi
+halo bro,salam
+hai kak,salam
+ada orang?,salam
+lagi online?,salam
+bisa bantu?,bantuan
+mau tanya dong,bantuan
+permisi dong,salam
+halo saya bingung mau pesan apa,bantuan
+hai saya lapar nih,rekomendasi
+halo saya pengen ngopi,cek_menu
+lagi panas enaknya minum apa,rekomendasi
+saya baru pertama ke cafe ini rekomendasinya apa,rekomendasi
+selamat pagi kak,salam
+selamat siang kak,salam
+selamat sore kak,salam
+selamat malam kak,salam
+met siang,salam
+met pagi,salam
+met malam,salam
+halo selamat pagi kak,salam
+ada minuman dingin?,cek_menu
+ada minuman panas?,cek_menu
+mau lihat menu minuman,cek_menu
+mau lihat menu makanan,cek_menu
+menu sarapan apa saja,cek_menu
+ada cemilan ringan,cek_menu
+ada jajanan,cek_menu
+makanan berat apa aja,cek_menu
+ada yang murah meriah,rekomendasi
+yang pas buat anak muda,rekomendasi
+menu apa yang bikin kenyang,rekomendasi
+pesan 3 nasi goreng,pesan
+saya mau beli 2 burger,pesan
+aku mau order 1 pizza,pesan
+minta 2 kopi hitam,pesan
+saya pesan 4 sate ayam,pesan
+mau beli 3 cappuccino,pesan
+pesan 1 milkshake coklat,pesan
+tolong 2 es teh,pesan
+mau beli makanan,pesan
+saya mau order minuman,pesan
+pesan minuman dong,pesan
+bener itu,konfirmasi
+iya benar pesanan saya,konfirmasi
+ok sip pesan,konfirmasi
+iya pesan itu,konfirmasi
+sudah benar,konfirmasi
+oke saya setuju,konfirmasi
+tidak pesan itu,tolak
+bukan itu ma,tolak
+salah pesanan,tolak
+nggak jadi pesan,tolak
+gak mau beli,tolak
+tidak ada pesanan,tolak
+batalkan pesanan saya,tolak
+saya urungkan niat saya,tolak
+makasih bantuannya,terima_kasih
+thanks kak,terima_kasih
+terima kasih banyak yaa,terima_kasih
+thanks for the help,terima_kasih
+makasih infonya,terima_kasih
+terima kasih atas rekomendasinya,terima_kasih
+udah dulu makasih,keluar
+selesai makasih,keluar
+cukup makasih,keluar
+bye makasih,keluar
+daah,keluar
+dadah makasih,keluar
+udah dulu ya,keluar
+selesai terima kasih,keluar
